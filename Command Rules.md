@@ -10,12 +10,13 @@
 | status[default values] | Array arg with default    | Must be last argument, Can optionally have '?' at end |
 
 ## Options
-| Key      | Description                 | Notes             |
-| -------- | --------------------------- | ----------------- |
-| -s       | Groupable boolean flag              | Must be a boolean |
-| -s\|-S   | Groupable boolean flag with aliases | Must be boolean   |
-| --status | Boolean flag                |                   |
-|          |                             |                   |
+| Key             | Description                         | Notes                                         |
+| --------------- | ----------------------------------- | --------------------------------------------- |
+| -s              | Groupable boolean flag              |                                               |
+| -s\|-S          | Groupable boolean flag with aliases |                                               |
+| --status        | Boolean flag                        |                                               |
+| --sts\|--status | Boolean flag with aliases           | '=' and '\[]' symbols can be added to the end |
+|                 |                                     |                                               |
 
   
 

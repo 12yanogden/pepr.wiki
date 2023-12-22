@@ -1,8 +1,8 @@
-| Key     | Description  | Notes                 |
-| ------- | ------------ | --------------------- |
-| status  | Required arg |                       |
-| status? | Optional arg | Must be last argument |
-|         |              |                       |
+| Key            | Description      | Notes                 |
+| -------------- | ---------------- | --------------------- |
+| status         | Required arg     |                       |
+| status?        | Optional arg     | Must be last argument |
+| status=default | Arg with default |                       |
 -
 | 
 

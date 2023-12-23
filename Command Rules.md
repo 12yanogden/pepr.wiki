@@ -10,27 +10,22 @@
 | status[default values] | Array arg with default    | Must be last argument, Can optionally have '?' at end |
 
 ## Options
-| Key             | Description                         | Notes                                         |
-| --------------- | ----------------------------------- | --------------------------------------------- |
-| -s              | Groupable boolean flag              |                                               |
-| -s\|-S          | Groupable boolean flag with aliases |                                               |
-| --status        | Boolean flag                        |                                               |
-| --sts\|--status | Boolean flag with aliases           | '=' and '\[]' symbols can be added to the end |
-|                 |                                     |                                               |
+
+NOTE: All options are optional
+
+| Key                      | Description                          | Notes                                         |
+| ------------------------ | ------------------------------------ | --------------------------------------------- |
+| -s                       | Groupable boolean flag               |                                               |
+| -s\|-S                   | Groupable boolean flag with aliases  |                                               |
+| --status                 | Boolean flag                         |                                               |
+| --sts\|--status          | Boolean flag with aliases            | '=' and '\[]' symbols can be added to the end |
+| --status=                | Flag with variable                   |                                               |
+| --status=default         | Flag with variable and default       |                                               |
+| --status=[]              | Flag with array variable             |                                               |
+| --status[default values] | Flag with array variable and default |                                               |                         |                                      |                                               |
 
   
 
-Flags ------------------------------------------------------------------------------------------------
-
-Flags: Boolean ---------------------------------------------------------------------------------------
-
--s // Single dash flags must be boolean
-
--s|-S // Single dash flags must be boolean
-
---status
-
--s|--status // Single dash flags must be boolean
 
 --sts|--status // Other aliases can have values, other symbols applied at end
 

@@ -8,18 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "490d4e10d8c8d42e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pepr Wiki.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "bbdd50389a06f461",
             "type": "leaf",
             "state": {
@@ -31,8 +19,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -169,8 +156,9 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "332f0e26246c4e56",
+  "active": "bbdd50389a06f461",
   "lastOpenFiles": [
+    "Home.md",
     "Pepr Wiki.md",
     "Command Rules.md"
   ]

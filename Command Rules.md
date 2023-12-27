@@ -10,7 +10,7 @@
 | status?=default           | Optional arg with default | Must be last argument |
 | status[]                  | Array arg                 | Must be last argument |
 | status[]?                 | Optional array arg        | Must be last argument |
-| status[]=[default values] | Array arg with default    | Must be last argument |
+| status[]=[default,values] | Array arg with default    | Must be last argument |
 
 ## Options
 | Key                      | Description                          | Notes                                         |
@@ -22,6 +22,6 @@
 | --status=                | Flag with variable                   |                                               |
 | --status=default         | Flag with variable and default       |                                               |
 | --status=[]              | Flag with array variable             |                                               |
-| --status=[default values] | Flag with array variable and default |                                               |
+| --status=[default,values] | Flag with array variable and default |                                               |
 
 NOTE: All options are optional :P

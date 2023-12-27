@@ -2,15 +2,15 @@
 \[-|--]key\[|alias]\[\[]]=
 
 ## Arguments
-| Key                    | Description               | Notes                                                 |
-| ---------------------- | ------------------------- | ----------------------------------------------------- |
-| status                 | Required arg              |                                                       |
-| status?                | Optional arg              | Must be last argument                                 |
-| status=default         | Arg with default          |                                                       |
-| status?=default        | Optional arg with default | Must be last argument                                 |
-| status[]               | Array arg                 | Must be last argument                                 |
-| status[]?              | Optional array arg        | Must be last argument                                 |
-| status[default values] | Array arg with default    | Must be last argument, Can optionally have '?' at end |
+| Key                       | Description               | Notes                 |
+| ------------------------- | ------------------------- | --------------------- |
+| status                    | Required arg              |                       |
+| status?                   | Optional arg              | Must be last argument |
+| status=default            | Arg with default          |                       |
+| status?=default           | Optional arg with default | Must be last argument |
+| status[]                  | Array arg                 | Must be last argument |
+| status[]?                 | Optional array arg        | Must be last argument |
+| status[]=[default values] | Array arg with default    | Must be last argument |
 
 ## Options
 | Key                      | Description                          | Notes                                         |

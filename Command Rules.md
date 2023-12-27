@@ -22,6 +22,6 @@
 | --status=                | Flag with variable                   |                                               |
 | --status=default         | Flag with variable and default       |                                               |
 | --status=[]              | Flag with array variable             |                                               |
-| --status[default values] | Flag with array variable and default |                                               |
+| --status=[default values] | Flag with array variable and default |                                               |
 
 NOTE: All options are optional :P

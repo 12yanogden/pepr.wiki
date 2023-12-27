@@ -18,8 +18,19 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "470f86523e4a254a",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.5.3"
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -156,7 +167,7 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "bbdd50389a06f461",
+  "active": "470f86523e4a254a",
   "lastOpenFiles": [
     "Home.md",
     "Pepr Wiki.md",

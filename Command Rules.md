@@ -11,7 +11,7 @@
 | status[]                  | Array arg                 | Must be last argument |
 | status[]?                 | Optional array arg        | Must be last argument |
 | status[]=[default,values] | Array arg with default    | Must be last argument |
-`[-|--][a-zA-Z0-9\|]+=?[a-zA-Z0-9]*`
+`[-|--][a-zA-Z0-9\|]+(=(([a-zA-Z0-9]*)|(([a-zA-Z0-9 ],)*[a-zA-Z0-9 ]+))?)?`
 ## Options
 | Key                      | Description                          | Notes                                         |
 | ------------------------ | ------------------------------------ | --------------------------------------------- |

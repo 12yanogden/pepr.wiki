@@ -6,7 +6,7 @@
 | ------------------------- | ------------------------- | --------------------- |
 | status                    | Required arg              |                       |
 | status?                   | Optional arg              | Must be last argument |
-| status=default            | Arg with default          |                       |
+| status=default            | Arg with default          | Must be last argument                      |
 | status?=default           | Optional arg with default | Must be last argument |
 | status[]                  | Array arg                 | Must be last argument |
 | status[]?                 | Optional array arg        | Must be last argument |
